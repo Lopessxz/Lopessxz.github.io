@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Simples</title>
+    <link rel="stylesheet" href="./css/styles.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <form id="registerForm">
+            <div class="divForm">
+                <input type="text" id="pnome" name="pnome" placeholder="Nome" pattern="[A-Za-zÀ-ÿ\s]+" required><br>
+                <input type="text" id="snome" name="snome" placeholder="Sobrenome" pattern="[A-Za-zÀ-ÿ\s]+" required><br>
+                <input type="text" id="nusuario" name="nusuario" placeholder="Nome de Usuário" required><br>
+                <input type="email" id="email" name="email" placeholder="Email" required><br>
+                <input type="password" id="senha" name="senha" placeholder="Senha" required><br>
+                <input type="password" id="csenha" name="csenha" placeholder="Confirme a Senha" required><br>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms"> Eu concordo com os <a href="#">Termos</a>
+                </label><br>
+                <button type="submit" id="btnRegistrar" disabled>REGISTRAR</button>
+            </div>
+        </form>
+
+        <!-- AQUI OS CARDS SERÃO GERADOS -->
+        <div id="cardsContainer"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

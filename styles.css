@@ -1,0 +1,131 @@
+html, body {
+    margin: 50px;
+    padding: 0;
+    background: #0F1022;
+    color: #C8C8D2;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+form {
+    background: linear-gradient(to bottom, #383745 0%, #161525 100%);
+    color: #C8C8D2;
+    height: 486px;
+    width: 270px;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #C8C8D2;
+    box-shadow: 0px 0px 10px #C8C8D2;
+}
+
+input {
+    background: linear-gradient(to bottom, #5A5A64 0%, #52525E 100%);
+    color: #C8C8D2;
+    height: 34px;
+    width: 246px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    padding-left: 30px;
+    border: none;
+}
+
+input::placeholder {
+    color: #C8C8D2;
+    opacity: 1;
+}
+
+.divForm{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    font-size: 20px;
+    border-radius: 8px;
+    color: #C8C8D2;
+    background: linear-gradient(to bottom, #5A5A64 0%, #52525E 100%);
+    width: 246px;
+    height: 38px;
+    border: none;
+    cursor: not-allowed;
+    transition: background 0.3s;
+    font-weight: 550;
+}
+
+.checkbox-label input[type="checkbox"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    appearance: auto;     
+    accent-color: #C8C8D2;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 246px;
+    margin: 15px auto 0;
+    text-align: left;  
+    font-size: 12px;
+    color: #C8C8D2;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+a{
+    color: #C8C8D2;
+    font-size: 12px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+#cardsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.cardUsuario {
+    background: linear-gradient(to bottom, #383745 0%, #161525 100%);
+    border: 1px solid #C8C8D2;
+    border-radius: 8px;
+    width: 270px;
+    padding: 15px;
+    box-shadow: 0px 0px 10px #C8C8D2;
+    color: #C8C8D2;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.cardUsuario:hover {
+    transform: scale(1.03);
+}
+
+.cardUsuario h3 {
+    margin: 0 0 8px 0;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.cardUsuario p {
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+#registerForm {
+    margin-bottom: 30px;
+}
